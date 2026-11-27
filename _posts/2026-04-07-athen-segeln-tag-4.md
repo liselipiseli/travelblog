@@ -51,7 +51,7 @@ Abends am Hafen haben wir uns dann erstmal wieder neu mit Bier eingedeckt.
 *Trinkerlaune auf der Hafenbank*
 
 ![Luis auf der Bank]({{ site.baseurl }}/assets/images/2026-04-07_luis-besoffen.jpg)
-*Bei manchen hat das Bier schneller gewirkt als bei anderen ;)*
+*Luis hatte sich statt Bier lieber direkt eine ganze Flasche Wein gegönnt. Die Flasche hat gewonnen ;)*
 
 Nach einem tollen Sonnenuntergang...
 
