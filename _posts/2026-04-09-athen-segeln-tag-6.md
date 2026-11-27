@@ -22,7 +22,7 @@ Die Reise zurück wurde angetreten. Dafür steuerten wir unseren altbekannten Ha
 
 Das Ablegen in Hydra ging schon gut los: Beim Anker-Hochholen haben wir direkt mal die erste fremde Ankerkette mit nach oben geangelt. Danach hieß es erstmal nur Motor, weil der Wind aus der falschen Richtung kam.
 
-Nachdem wir die vorigen Tage unsere Segel immer wieder nur probeweise herausgeholt und meist nach 10 Minuten aufgrund zu geringer Knoten Wind wieder reingeholt hatten, frischte es an diesem Tag plötzlich auf. Aus 5 Knoten wurden von einer Sekunde auf die andere plötzlich mehr als 20. Zum Glück hatten wir da den Motor an und nicht die Segel draußen. Der Spuk hat zum Glück schnell wieder nachgelassen, und mit Schwimmwesten und Vorsegel ging's dann bei 10–15 Knoten Wind weiter.
+Nachdem wir die vorigen Tage unsere Segel immer wieder nur probeweise herausgeholt und meist nach 10 Minuten aufgrund zu geringer Knoten Wind wieder reingeholt hatten, frischte es an diesem Tag plötzlich auf. Aus 5 Knoten wurden von einer Sekunde auf die andere plötzlich mehr als 20. Zum Glück hatten wir da den Motor an und nicht die Segel draußen. Der Spuk war aber schnell wieder vorbei, und mit Schwimmwesten und Vorsegel ging's dann bei 10–15 Knoten Wind weiter.
 
 ![Wilde See]({{ site.baseurl }}/assets/images/2026-04-09_wilde-see.jpg)
 *Schwimmwesten an, jetzt wird's ernst*
