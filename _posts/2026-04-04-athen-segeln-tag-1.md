@@ -19,7 +19,7 @@ images:
   - 2026-04-04_sonnenuntergang.jpg
   - 2026-04-04_bar-abend.jpg
 ---
-Nachdem wir schon vormittags aus unserem Airbnb rausmusste, machten wir einen spontanen Plan die Zeit nicht am Hafen zu verbringen und dort mit unseren Sachen zu warten bis wir aufs Boot können, sondern lieber noch etwas zu erleben. Also fragten wir bei Xing nach, ob wir unsere Koffer und Taschen in seiner Wohnung lassen können. War ok. Also sind wir ins Museum. Basil & Elise Goulandris Foundation. Mal wieder ein wenig Picasso:
+Nachdem wir schon vormittags aus unserem Airbnb rausmussten, machten wir einen spontanen Plan die Zeit nicht am Hafen zu verbringen und dort mit unseren Sachen zu warten bis wir aufs Boot können, sondern lieber noch etwas zu erleben. Also fragten wir bei Xing nach, ob wir unsere Koffer und Taschen in seiner Wohnung lassen können. War ok. Also sind wir ins Museum. Basil & Elise Goulandris Foundation. Mal wieder ein wenig Picasso:
 
 ![Kein Picasso, aber tolle Farben.]({{ site.baseurl }}/assets/images/2026-04-04_museum.jpg)
 *Kein Picasso, aber tolle Farben.*
@@ -43,7 +43,7 @@ Nach einer einstündigen Übergabe seines heiligen Bootes und ein paar Kreditkar
 Luis kam erst ziemlich spät in Athen an, daher sind wir nochmal in die Stadt gefahren. Aber nicht nur um Luis abzuholen, sondern auch um Fab die besten Bars von Athen zu zeigen. Diesmal haben wir "The Bar In Front Of The Bar" getestet. Hat Spaß gemacht, trotz ein bisschen Regen.
 
 ![Bar-Abend]({{ site.baseurl }}/assets/images/2026-04-04_bar-abend.jpg)
-*Bar-Abend in Athen*![Kein Picasso, aber tolle Farben.]({{ site.baseurl }}/assets/images/2026-04-04_museum.jpg "Kein Picasso, aber tolle Farben.")
+*Bar-Abend in Athen*
 
 Als Luis da war ging's dann noch in die "Baba au Rum" in der wir ja bereits schon ein paar Tage vorher waren. Einfach sehr angenehmer Flair, auf jeden Fall zu empfehlen. Leisten kann man sich da halt nur einen Drink. Dafür genießt man den mehr :)
 
