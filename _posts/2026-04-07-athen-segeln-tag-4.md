@@ -2,7 +2,7 @@
 layout: day
 type: day
 trip_id: slow-sailing-club
-trip_title: "Slow (bzw. eher No) Sailing Club"
+trip_title: Slow Sailing Club
 title: "Ermioni — Eine lange Reise"
 date: 2026-04-07
 day_number: 4

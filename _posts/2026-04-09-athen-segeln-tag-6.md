@@ -2,7 +2,7 @@
 layout: day
 type: day
 trip_id: slow-sailing-club
-trip_title: "Slow (bzw. eher No) Sailing Club"
+trip_title: Slow Sailing Club
 title: "Perdika — 24 Knoten Wind"
 date: 2026-04-09
 day_number: 6
