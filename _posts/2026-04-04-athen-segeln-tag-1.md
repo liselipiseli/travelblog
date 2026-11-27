@@ -18,6 +18,8 @@ images:
   - 2026-04-04_fab-am-hafen.jpg
   - 2026-04-04_sonnenuntergang.jpg
   - 2026-04-04_bar-abend.jpg
+  - 2026-04-04_kunst.jpg
+  - 2026-04-04_lisa.jpg
 ---
 Nachdem wir schon vormittags aus unserem Airbnb rausmussten, machten wir einen spontanen Plan die Zeit nicht am Hafen zu verbringen und dort mit unseren Sachen zu warten bis wir aufs Boot können, sondern lieber noch etwas zu erleben. Also fragten wir bei Xing nach, ob wir unsere Koffer und Taschen in seiner Wohnung lassen können. War ok. Also sind wir ins Museum. Basil & Elise Goulandris Foundation. Mal wieder ein wenig Picasso:
 
