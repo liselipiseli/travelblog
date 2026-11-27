@@ -17,6 +17,7 @@ cover_position: "center 60%"
 images:
   - 2026-04-09_wilde-see.jpg
   - 2026-04-09_im-hafen.jpg
+  - 2026-04-09_dickes-ding.jpg
 ---
 Die Reise zurück wurde angetreten. Dafür steuerten wir unseren altbekannten Hafen in Perdika an.
 
@@ -33,5 +34,8 @@ So kamen wir dann erfolgreich in Perdika an. Dort warteten Seitenwind und 2 Stun
 *Endlich fest. Danke, Opi!*
 
 Neben uns legte dann ein dickes Ding an. Da hatten die Jungs die Ehre, die Seile zu spannen. Großer, reicher Nachbar also.
+
+![Unser Nachbar]({{ site.baseurl }}/assets/images/2026-04-09_dickes-ding.jpg)
+*Das dicke Ding. Sogar mit Unterwasserbeleuchtung.*
 
 Und Constantin hat übrigens immer noch keinen Fisch gefangen.
