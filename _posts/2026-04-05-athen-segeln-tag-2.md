@@ -37,11 +37,11 @@ Safety first. Deswegen Schwimmwesten an, bei den beiden Kapitänen weiß man auc
 
 So ließen wir Athen hinter uns. Und unsere Reise führte uns...
 
-![](2026-04-05_essen.jpg "... nach leckerem indischen Köstlichkeiten und einem Topf Reis...")
+![]({{ site.baseurl }}/assets/images/2026-04-05_essen.jpg "... nach leckerem indischen Köstlichkeiten und einem Topf Reis...")
 
 ... nach Perdika.
 
-![](2026-04-05_luis-seil.jpg "Vorher aber hier noch Luis in Action. ")
+![]({{ site.baseurl }}/assets/images/2026-04-05_luis-seil.jpg "Vorher aber hier noch Luis in Action. ")
 
 Erstes Mal mit Anker anlegen hat trotz Angst vor Seitenwind sehr gut geklappt. Dann wurde das Meer getestet, nachdem wir sichergestellt hatten, dass da keine gefährlichen Jellyfish herumtreiben. Mit aufgeschrabtem Knie ging's dann abends, nach ein bisschen Zittern in der Sonne, zum leckeren Essen im Sonnenuntergang.
 

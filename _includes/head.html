@@ -11,7 +11,7 @@
 <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
 <meta property="og:site_name" content="Bricks — Reisetagebuch">
 {% if page.cover_image %}
-<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/{{ page.cover_image }}">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/{{ page.cover_image | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}">
 {% else %}
 <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/og-default.jpg">
 {% endif %}
@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}Bricks — Reisetagebuch{% endif %}">
 <meta name="twitter:description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | truncatewords: 25 }}{% else %}Persönliches Reisetagebuch von Lisa.{% endif %}">
 {% if page.cover_image %}
-<meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/{{ page.cover_image }}">
+<meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/{{ page.cover_image | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}">
 {% endif %}
 
 <!-- Favicon -->

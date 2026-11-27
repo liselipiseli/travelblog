@@ -219,7 +219,7 @@ layout: null
 <div class="trip-hero">
   <div class="trip-hero-image">
     {% if page.cover_image %}
-    <img src="{{ site.baseurl }}/assets/images/{{ page.cover_image }}" alt="{{ page.title }}" loading="lazy">
+    <img src="{{ site.baseurl }}/assets/images/{{ page.cover_image | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}" alt="{{ page.title }}" loading="lazy">
     {% endif %}
   </div>
   <div class="trip-hero-meta">
@@ -289,7 +289,7 @@ layout: null
           <div class="day-excerpt">{{ day.excerpt | strip_html | truncatewords: 20 }}</div>
         </div>
         {% if day.cover_image %}
-        <div class="day-image" style="background-image:url('{{ site.baseurl }}/assets/images/{{ day.cover_image }}');"></div>
+        <div class="day-image" style="background-image:url('{{ site.baseurl }}/assets/images/{{ day.cover_image | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}');"></div>
         {% endif %}
         <span class="day-arrow">→</span>
       </div>
@@ -322,7 +322,7 @@ layout: null
   <div class="trip-gallery-grid">
     {% for img in all_images %}
     <div class="trip-gal-item">
-      <img src="{{ site.baseurl }}/assets/images/{{ img }}" alt="{{ page.title }}" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/{{ img | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}" alt="{{ page.title }}" loading="lazy">
     </div>
     {% endfor %}
   </div>

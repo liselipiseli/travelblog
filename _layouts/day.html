@@ -299,7 +299,7 @@ layout: null
   </div>
   <div class="day-hero-right">
     {% if page.cover_image %}
-    <div class="day-hero-bg" style="background-image: url('{{ site.baseurl }}/assets/images/{{ page.cover_image }}'); background-position: {{ page.cover_position | default: 'center 60%' }};"></div>
+    <div class="day-hero-bg" style="background-image: url('{{ site.baseurl }}/assets/images/{{ page.cover_image | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}'); background-position: {{ page.cover_position | default: 'center 60%' }};"></div>
     {% endif %}
     <h1 class="day-title">{{ page.title }}</h1>
     <div class="day-date-row">
@@ -420,6 +420,14 @@ if (localStorage.getItem('darkmode') === '1') {
 }
 const btt = document.getElementById('backToTop');
 window.addEventListener('scroll', () => { btt.classList.toggle('visible', window.scrollY > 400); });
+
+// BILDPFADE REPARIEREN: Bilder ohne Ordnerpfad (z.B. aus dem CMS) auf assets/images umbiegen
+document.querySelectorAll('.day-body img').forEach(img => {
+  const src = img.getAttribute('src') || '';
+  if (src && !/^(https?:)?\/|^data:/.test(src)) {
+    img.src = '{{ site.baseurl }}/assets/images/' + src.replace(/^(\.\/)?(assets\/images\/)?/, '');
+  }
+});
 
 // LIGHTBOX
 document.querySelectorAll('.day-body img').forEach(img => {

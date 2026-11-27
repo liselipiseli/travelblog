@@ -94,6 +94,8 @@ collections:
         name: "body"
         widget: "markdown"
         required: false
+        media_folder: "/assets/images"
+        public_folder: "/travelblog/assets/images"
 
   - name: "days"
     label: "Reisetage"
@@ -188,4 +190,8 @@ collections:
           widget: "image"
           media_folder: "/assets/images"
           public_folder: ""
-      - { label: "Haupttext", name: "body", widget: "markdown" }
+      - label: "Haupttext"
+        name: "body"
+        widget: "markdown"
+        media_folder: "/assets/images"
+        public_folder: "/travelblog/assets/images"

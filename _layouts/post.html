@@ -194,7 +194,7 @@ layout: null
 <div class="post-hero">
   <div class="post-hero-image">
     {% if page.cover_image %}
-    <img src="{{ site.baseurl }}/assets/images/{{ page.cover_image }}"
+    <img src="{{ site.baseurl }}/assets/images/{{ page.cover_image | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}"
          alt="{{ page.title }}"
          loading="lazy"
          style="object-position: {{ page.cover_position | default: 'center 60%' }};">
@@ -277,7 +277,7 @@ layout: null
   <div class="related-grid">
     {% for post in related %}
     <a class="related-item" href="{{ site.baseurl }}{{ post.url }}">
-      <div class="related-img" style="{% if post.cover_image %}background-image:url('{{ site.baseurl }}/assets/images/{{ post.cover_image }}');{% else %}background: linear-gradient(140deg, {{ post.cover_color | default: '#a8c4d4' }}, {{ post.cover_color_dark | default: '#5a90aa' }});{% endif %}"></div>
+      <div class="related-img" style="{% if post.cover_image %}background-image:url('{{ site.baseurl }}/assets/images/{{ post.cover_image | remove_first: '/travelblog/assets/images/' | remove_first: '/assets/images/' | remove_first: 'assets/images/' }}');{% else %}background: linear-gradient(140deg, {{ post.cover_color | default: '#a8c4d4' }}, {{ post.cover_color_dark | default: '#5a90aa' }});{% endif %}"></div>
       <div class="related-info">
         <div class="related-region">{{ post.region }} · {{ post.date | date: "%B %Y" }}</div>
         <div class="related-title">{{ post.title }}</div>
@@ -389,6 +389,14 @@ if (localStorage.getItem('darkmode') === '1') {
 const btt = document.getElementById('backToTop');
 window.addEventListener('scroll', () => {
   btt.classList.toggle('visible', window.scrollY > 400);
+});
+
+// BILDPFADE REPARIEREN: Bilder ohne Ordnerpfad (z.B. aus dem CMS) auf assets/images umbiegen
+document.querySelectorAll('.post-body img').forEach(img => {
+  const src = img.getAttribute('src') || '';
+  if (src && !/^(https?:)?\/|^data:/.test(src)) {
+    img.src = '{{ site.baseurl }}/assets/images/' + src.replace(/^(\.\/)?(assets\/images\/)?/, '');
+  }
 });
 
 // LIGHTBOX
